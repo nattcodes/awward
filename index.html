@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Love+Light&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=polysans@300,400,500,600,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <!-- New Content Section -->
+    <section class="content-section">
+        <div class="content-wrapper">
+            <div class="content-layout">
+                <!-- Left Side: Images -->
+                <div class="content-images">
+                    <div class="large-image">
+                        <img src="./assets/1.webp" alt="Service Image">
+                    </div>
+                    <div class="small-image">
+                        <img src="./assets/2.webp" alt="Service Detail">
+                    </div>
+                </div>
+
+                <!-- Right Side: Content -->
+                <div class="content-info">
+                    <div class="content-header">
+                        <span class="header-label">our story</span>
+                    </div>
+                    <h2 class="content-title">Inside Mena Nath Media</h2>
+                    <p class="content-description">We are your all in one hub for media excellence. Our mission is to
+                        redefine agency services across both corporate and entertainment circles. We provide
+                        comprehensive solutions in media, public relations, and influencer marketing, crafting success
+                        stories for individuals, corporate organizations, and private brands across Lagos.</p>
+
+                    <div class="content-cta">
+                        <span class="read-more">[read more]</span>
+                        <div class="send-brief">
+                            <span class="send-brief-text">send a brief</span>
+                            <svg class="arrow-svg" width="24" height="20" viewBox="0 0 24 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M7 4L13 10L7 16" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M13 4L19 10L13 16" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="horizontal-section" id="service">
+        <div class="sticky-wrapper">
+            <div class="cards-container">
+                <article class="card card-services">
+                    <p class="services-label">Our Services</p>
+                    <h1>Tailored Solutions for Every Need</h1>
+                    <h3>We specialize in delivering innovative and customized services designed to elevate your brand
+                        and achieve your goals. From strategic planning to creative execution, our expertise spans a
+                        wide range of areas, ensuring we bring your vision to life with precision and excellence.
+                    </h3>
+                    <div class="services-cta">
+                        <span class="see-services">[see services]</span>
+                        <div class="services-social-icons">
+                            <a href="https://www.instagram.com/menanathmedia/" class="social-icon instagram"
+                                target="_blank">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-icon linkedin" target="_blank">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-icon twitter" target="_blank">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-icon facebook" target="_blank">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-icon tiktok" target="_blank">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card pix-ser">
+                    <img src="./WhatsApp Image 2025-01-02 at 21.38.04_b626aaf6.jpg" alt="Talent Management">
+                    <div class="card-content">
+                        <span class="card-tag">Talent Management</span>
+                        <h2>Elevate Your Talent With Our Management Service</h2>
+                    </div>
+                </article>
+                <article class="card pix-ser">
+                    <img src="./WhatsApp Image 2025-01-02 at 21.38.29_c968d483.jpg" alt="Content Production">
+                    <div class="card-content">
+                        <div class="card-tag">Content Production</div>
+                        <h2>Crafting compelling narratives for your brand's success</h2>
+                    </div>
+                </article>
+                <article class="card pix-ser">
+                    <img src="./WhatsApp Image 2025-01-02 at 21.41.56_65e1053b.jpg" alt="Public Relations">
+                    <div class="card-content">
+                        <div class="card-tag">Public Relations</div>
+                        <h2>Manage your public image and media presence through strategic PR campaigns</h2>
+                    </div>
+                </article>
+                <article class="card pix-ser">
+                    <img src="./WhatsApp Image 2025-01-02 at 21.43.49_d4132407.jpg" alt="Social Media Management">
+                    <div class="card-content">
+                        <div class="card-tag">Social Media Management</div>
+                        <h2>Maximizing Visibility & Optimizing Impact</h2>
+                    </div>
+                </article>
+                <article class="card pix-ser">
+                    <img src="./man-doing-makeup-indoors_23-2150245017.jpg" alt="Influencer Marketing">
+                    <div class="card-content">
+                        <div class="card-tag">Influencer Marketing</div>
+                        <h2>Elevate your brand's reach with our dynamic strategies</h2>
+                    </div>
+                </article>
+            </div>
+        </div>
+        <div class="spacer"></div>
+    </section>
+
+    <!-- Supported Section -->
+    <section class="supported-section">
+        <h2 class="section-title">Trusted by the Best</h2>
+
+        <div class="logo-carousel">
+            <div class="logo-track">
+                <!-- First Loop -->
+                <div class="logo-item"><img src="./assets/Assests/2.png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (31).png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/1.png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (27).png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (25).png" alt=""></div>
+
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (26).png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (30).png" alt=""></div>
+                <div class="logo-item logo-item-large"><img src="./assets/Assests/Untitled design (70).png" alt="">
+                </div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (71).png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (72).png" alt=""></div>
+
+                <!-- Duplicate Loop for infinite effect -->
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (31).png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/1.png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (27).png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (25).png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/2.png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (26).png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (30).png" alt=""></div>
+                <div class="logo-item logo-item-large"><img src="./assets/Assests/Untitled design (70).png" alt="">
+                </div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (71).png" alt=""></div>
+                <div class="logo-item"><img src="./assets/Assests/Untitled design (72).png" alt=""></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Why Choose Us Section -->
+    <section class="why_choose_us">
+        <div class="stacking-container">
+            <div class="stacking-grid">
+                <!-- Left Column -->
+                <div class="stacking-left-column">
+                    <p class="stacking-subtitle">Why Choose Us</p>
+                    <h1 class="stacking-title">What Makes Us Your Ideal Creative Partner</h1>
+                    <p class="stacking-description">
+                        Our team combines creativity with strategy, ensuring every project is both visually
+                        stunning
+                        and
+                        results-driven.
+                        With a focus on collaboration, innovation, and attention to detail, we're the creative
+                        partner
+                        you
+                        can trust to bring your vision to life.
+                    </p>
+                    <div class="send-brief send-brief-yellow">
+                        <span class="send-brief-text">send a brief</span>
+                        <svg class="arrow-svg" width="24" height="20" viewBox="0 0 24 20" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 4L13 10L7 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M13 4L19 10L13 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Right Column - Cards -->
+                <div class="stacking-cards">
+                    <div class="stacking-card">
+                        <div class="stacking-icon-container">
+                            <img style="width: 50px;"
+                                src="https://cdn.prod.website-files.com/674148b99c01360689bd0155/6741532dfd0df43aea66ddd2_Collaborative%20Approach.svg"
+                                alt="">
+                        </div>
+                        <h3 class="stacking-card-title">Collaborative Approach</h3>
+                        <p class="stacking-card-description">
+                            We believe in working closely with our clients, ensuring your vision and goals are
+                            at
+                            the
+                            forefront of every decision we make.
+                        </p>
+                    </div>
+
+                    <div class="stacking-card">
+                        <div class="stacking-icon-container">
+                            <img style="width: 50px;"
+                                src="https://cdn.prod.website-files.com/674148b99c01360689bd0155/6741532dfd0df43aea66ddd4_Result%20Driven%20Approach.svg"
+                                alt="">
+                        </div>
+                        <h3 class="stacking-card-title">Results-Driven Design</h3>
+                        <p class="stacking-card-description">
+                            Beyond aesthetics, our designs are focused on delivering real results—whether it's
+                            increasing
+                            engagement, driving sales, or elevating your brand's presence.
+                        </p>
+                    </div>
+
+                    <div class="stacking-card">
+                        <div class="stacking-icon-container">
+                            <img style="width: 50px;"
+                                src="https://cdn.prod.website-files.com/674148b99c01360689bd0155/6741532dfd0df43aea66ddd1_Proven%20Track%20Record.svg"
+                                alt="">
+                        </div>
+                        <h3 class="stacking-card-title">Timely Delivery</h3>
+                        <p class="stacking-card-description">
+                            We understand the importance of deadlines and ensure your projects are delivered on
+                            time
+                            without
+                            compromising on quality or attention to detail.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="tes-sec-container">
+            <p>Testimonials</p>
+            <div class="people-thoughts" id="testimonial">
+                <h1 class="testimonial-quote">“Working with Mena Nath Media completely transformed our brand presence
+                    online.”</h1>
+
+                <div class="testimonial-bottom">
+                    <div class="testimonial-meta">
+                        <div class="testimonial-index" id="testimonialIndex">1/6</div>
+                        <div class="testimonial-person">
+                            <img class="ts-img" src="./assets/Assests/66ed915100c99d84e4d1fa82_blog-4.jpg"
+                                alt="Adanna Okafor">
+                            <div class="testimonial-person-text">
+                                <h2 class="testimonial-name">Adanna Okafor</h2>
+                                <p class="testimonial-role">Brand Manager</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-controls">
+                        <button class="testimonial-btn" id="testimonialPrev" aria-label="Previous testimonial">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="testimonial-btn" id="testimonialNext" aria-label="Next testimonial">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+        <div class="blog-header">
+            <div class="blog-header-text">
+                <p class="blog-label">BLOG</p>
+                <h2 class="blog-title">Latest news</h2>
+                <p class="blog-subtitle">
+                    Stay informed! Explore our latest updates on media, brand strategy, influencer marketing
+                    and industry trends.
+                </p>
+            </div>
+            <button class="blog-view-all">[VIEW ALL BLOGS]</button>
+        </div>
+
+        <div class="blog-grid">
+            <!-- Main large card on the left -->
+            <article class="blog-main-card">
+                <div class="blog-main-image">
+                    <img src="https://www.bellanaija.com/wp-content/uploads/2025/01/474508743_18481267849000288_4225347788163143908_n-e1737474751292-400x400.jpg"
+                        alt="Tax-saving strategies">
+                    <span class="blog-tag">Insights</span>
+                </div>
+                <div class="blog-main-content">
+                    <h3 class="blog-main-title">Tax-saving strategies for creative businesses</h3>
+                    <p class="blog-main-description">
+                        Discover practical tips to maximise returns on campaigns, streamline budgets,
+                        and make every naira spent on media work harder.
+                    </p>
+                    <div class="blog-meta-row">
+                        <span class="blog-meta-date">July 29, 2025</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Right side grid of cards -->
+            <div class="blog-side-grid">
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="https://www.bellanaija.com/wp-content/uploads/2025/01/Fisayo-Longe-1-560x600.jpg"
+                            alt="Building Wealth">
+                        <span class="blog-tag">Campaigns</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <h4 class="blog-card-title">Building visibility: smart strategies for a shifting economy</h4>
+                        <span class="blog-meta-date">January 02, 2025</span>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="https://www.bellanaija.com/wp-content/uploads/2025/01/470918359_18475438732059547_1591185871206724110_n-e1737549508326-400x400.jpg"
+                            alt="Shaping Tomorrow">
+                        <span class="blog-tag">Business</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <h4 class="blog-card-title">Shaping tomorrow: how teams drive creative innovation</h4>
+                        <span class="blog-meta-date">December 30, 2024</span>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="https://images.pexels.com/photos/1181519/pexels-photo-1181519.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Data-driven decisions">
+                        <span class="blog-tag">Market Trends</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <h4 class="blog-card-title">Data-driven decisions: understanding today&apos;s signals</h4>
+                        <span class="blog-meta-date">June 02, 2025</span>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Decoding finance">
+                        <span class="blog-tag">Investment</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <h4 class="blog-card-title">Decoding finance: key trends every leader should know</h4>
+                        <span class="blog-meta-date">May 30, 2025</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- News1207 Section -->
+    <section class="news1207">
+        <div class="news1207-container">
+            <div class="news1207-content">
+                <h1>Stay Plugged in with 1207 daily</h1>
+                <p>Regular Updates, Good news, Trends, Pop Culture & Entertainment
+                </p>
+                <a href="http://1207daily.com"><button>visit →</button></a>
+            </div>
+
+            <div class="news1207-cards-container">
+                <div class="news1207-card">
+                    <div class="news1207-card-image"></div>
+                    <h2>The importance of A/B testing your website for optimal results</h2>
+                    <div class="news1207-meta">
+                        <span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                            November 11, 2024
+                        </span>
+                        <span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            8 mins
+                        </span>
+                    </div>
+                    <div style="display: flex; align-items: center; justify-content: space-between;">
+                        <a href="http://1207daily.com"><button>
+                                Read more →
+                            </button></a>
+                        <img width="40px" src="./assets/Assests/Untitled design (32).png" alt="1207 Logo">
+                    </div>
+                </div>
+
+                <div class="news1207-card">
+                    <div class="news1207-card-image"></div>
+                    <h2>Creating engaging user interfaces with modern design principles</h2>
+                    <div class="news1207-meta">
+                        <span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                            November 10, 2024
+                        </span>
+                        <span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            6 mins
+                        </span>
+                    </div>
+                    <div style="display: flex; align-items: center; justify-content: space-between;">
+                        <a href="http://1207daily.com"><button>
+                                Read more →
+                            </button></a>
+                        <img width="40px" src="./assets/Assests/Untitled design (32).png" alt="1207 Logo">
+                    </div>
+                </div>
+
+                <div class="news1207-card">
+                    <div class="news1207-card-image"></div>
+                    <h2>Best practices for modern web development workflows
+                    </h2>
+                    <div class="news1207-meta">
+                        <span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                            November 9, 2024
+                        </span>
+                        <span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            7 mins
+                        </span>
+                    </div>
+                    <div style="display: flex; align-items: center; justify-content: space-between;">
+                        <a href="http://1207daily.com"><button>
+                                Read more →
+                            </button></a>
+                        <img width="40px" src="./assets/Assests/Untitled design (32).png" alt="1207 Logo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="mnm-footer-content">
+            <div class="mnm-footer-section">
+                <img src="./assets/Branding (1).png" class="mnm-logo" />
+                <p class="mnm-description">
+                    We have a very simple goal; "To move the world forward". Even though we are just a single company,
+                    we take such pride in brainstorming ideas that move people around the world.
+                </p>
+                <p style="font-family: PolySans Median; font-size: 1.1rem;" class="mnm-description">
+                    Networks
+                </p>
+                <div class="footer-social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-tiktok"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+            <div style="display: flex; gap: 5rem;">
+                <div class="mnm-footer-section">
+                    <h2>Sitemap</h2>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+    </div>
+
+                <div class="mnm-footer-section">
+                    <h2>Address</h2>
+                    <ul>
+                        <p style="margin-bottom: .7rem; font-size: .9rem;">Lagos</p>
+                        <li style="max-width: 200px;">99 Wall St Suite 5917, New York, NY 10005, USA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mnm-footer-section">
+                <h2>Contact</h2>
+                <ul>
+                    <li>(123) 456-7890</li>
+                    <li>menanathmedia@gmail.com</li>
+                    <div class="news1207-content">
+                        <button
+                            style="background-color: #fdc73e; color: black;padding: .5rem 1.5rem; font-size: .9rem;">send
+                            a
+                            brief
+                            →</button>
+                    </div>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
